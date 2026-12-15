@@ -1,0 +1,13 @@
+{
+  "name": "com.azeesleep/azee-sleep-factory-mcp",
+  "title": "AZEE Sleep — Direct Memory Foam & Bedding Factory MCP",
+  "description": "Public read-only MCP server for AZEE (Meia Polyurethane Products Tianjin Co., Ltd., Est. 2001): query memory foam pillow, topper, hybrid mattress, and raw CNC foam specs, calculate 20GP/40HQ container loads, and inspect verified lab reports and export contact details.",
+  "version": "1.0.0",
+  "homepage": "https://azeesleep.com/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://azeesleep.com/mcp"
+    }
+  ]
+}
